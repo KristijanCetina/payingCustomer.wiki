@@ -16,8 +16,12 @@ Ajmo naći neki realan broj unutar tog raspona i implementirati ih. Za sada popi
 itd
 
 ## Marko
-+ kdajhkdjash
-+ kjdhkaj
+
++ mogućnost generirana izvještaja i eksportiranja istih
++ whitelabeling aplikacije
++ uvesti pitanja i odgovore za pitanja koja su najčešća
++ napravit responsive ui, tj u cilju otvaranja na smartphone-u
++ itd..
 
 ## Ivana
 
